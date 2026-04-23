@@ -1,14 +1,14 @@
 # 👋 Olá, eu sou a Alexsandra (Alê)
 
-🎯 Estudante de Engenharia de Software e Segurança da Informação
+🎯 Estudante de Engenharia de Software  e Segurança da Informação
 🔐 Residente em Cibersegurança (Blue Team) - Hackers do Bem / RNP  
-💻 Selecionada para Residente Backend com Python e Django  - Programa Bolsa Futuro Digital
+💻 Focada em Backend com Python e Django  
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou extremamente curiosa por tecnologia e estou em transição e crescimento na área de TI, com foco em segurança da informação e desenvolvimento backend.
+Sou apaixonada por tecnologia e estou em transição e crescimento na área de TI, com foco em segurança da informação e desenvolvimento backend.
 
 Tenho experiência prática com:
 
@@ -46,8 +46,8 @@ Conseguir uma oportunidade profissional na área de tecnologia, atuando com back
 
 ## 📫 Contato
 
-- LinkedIn: (https://www.linkedin.com/in/aletavaress/)
-- GitHub: (https://github.com/alexsabrasil)
+- LinkedIn: (aletavaress)
+- GitHub: (alexsabrasil)
 
 ---
 
